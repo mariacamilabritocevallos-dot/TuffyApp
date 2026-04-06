@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Tuffy App 🐶</string>
+    <string name="btn_adoptar">Adoptar mascota</string>
+    <string name="logo_desc">Logo de Tuffy</string>
+</resources>
